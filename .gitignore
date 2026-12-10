@@ -1,0 +1,10 @@
+/target/
+/data/
+/work/
+/outputs/
+/.classpath
+/.project
+/.settings/
+*.log
+*.mv.db
+*.trace.db

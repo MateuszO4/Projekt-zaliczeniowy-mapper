@@ -1,0 +1,17 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Co ugotuję?",
+            "request": "launch",
+            "mainClass": "pl.cougotuje.CoUgotujeApplication",
+            "cwd": "${workspaceFolder}",
+            "args": [
+                "--logging.level.org.hibernate.SQL=DEBUG",
+                "--logging.level.org.hibernate.orm.jdbc.bind=TRACE"
+            ],
+            "console": "integratedTerminal"
+        }
+    ]
+}
